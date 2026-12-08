@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "publisher": "Dismantlr contributors",
+    "copyright": "MIT License",
+    "license": "MIT",
+    "shortDescription": "3D model library for Unreal Engine 5",
+    "resources": {
+      "../../workers/unreal/*.py": "workers/unreal/",
+      "../../workers/ue-plugin/DismantlrBridge/DismantlrBridge.uplugin": "workers/ue-plugin/DismantlrBridge/DismantlrBridge.uplugin",
+      "../../workers/ue-plugin/DismantlrBridge/Content/Python/*.py": "workers/ue-plugin/DismantlrBridge/Content/Python/"
+    }
+  }
+}

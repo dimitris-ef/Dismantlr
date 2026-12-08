@@ -1,0 +1,15 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "0.3",
+	"FriendlyName": "Dismantlr Bridge",
+	"Description": "Lets the Dismantlr app see that this editor is open and show models it sends in the Content Browser.",
+	"Category": "Editor",
+	"CreatedBy": "Dismantlr",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"Plugins": [
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true }
+	]
+}
