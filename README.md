@@ -2,7 +2,14 @@
 
 # Dismantlr
 
-A free desktop library for the 3D models in Unreal Engine 5 asset packs you own. Dismantlr takes each pack
+<p align="center">
+  <a href="https://github.com/dimitris-ef/Dismantlr/releases/latest"><img src="https://img.shields.io/github/v/release/dimitris-ef/Dismantlr" alt="Latest release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue" alt="License: PolyForm Noncommercial 1.0.0" /></a>
+</p>
+
+Dismantlr is **source-available**: free for personal and noncommercial use. Commercial use needs permission (see [License & commercial use](#license--commercial-use)).
+
+A desktop library for the 3D models in Unreal Engine 5 asset packs you own. Dismantlr takes each pack
 apart into single models, renders a thumbnail and a spinning preview of each one, tags them, and sends any
 model to your UE5 project in about a second: just that model and the files it needs, nothing else from the pack.
 
@@ -31,7 +38,9 @@ Windows only for now.
 
 ## Install
 
-Download the latest installer from the Releases page and run it. It installs:
+Download `Dismantlr-Setup-<version>.exe` from the [latest release](https://github.com/dimitris-ef/Dismantlr/releases/latest) and run it.
+The installer isn't code-signed, so SmartScreen may say "Windows protected your PC". Click **More info → Run anyway**.
+It installs:
 
 - `dismantlr.exe`, the app
 - `dismantlr-mcp.exe`, the MCP server
@@ -89,6 +98,12 @@ npm run release       # build the exes and installers into src-tauri/target/dist
   share any assets, and the models stay under their original licences.
 - Everything runs on your computer. Nothing is sent anywhere except AI tagging requests, if you turn that on.
 
-## License
+## License & commercial use
 
-[MIT](LICENSE)
+Dismantlr is released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is source-available, not "open source" in the OSI sense, because commercial use is not included.
+
+- **Free** for personal, hobby, educational and non-profit use. You may use it, change it and share it for those purposes.
+- **Commercial use needs written permission from the author.** That includes use by businesses, in paid websites or services, and bundling it in paid products. To ask, open a GitHub issue or contact [`dimitris-ef`](https://github.com/dimitris-ef).
+- **Keep the notice.** Every copy, changed or not, must include the license terms (or their URL) and the `Required Notice:` copyright line at the top of [LICENSE](LICENSE).
+
+Dismantlr is not affiliated with Epic Games. Unreal and Unreal Engine are trademarks of Epic Games, Inc.

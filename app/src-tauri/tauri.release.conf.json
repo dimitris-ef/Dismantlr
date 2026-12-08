@@ -2,8 +2,8 @@
   "$schema": "https://schema.tauri.app/config/2",
   "bundle": {
     "publisher": "Dismantlr contributors",
-    "copyright": "MIT License",
-    "license": "MIT",
+    "copyright": "Copyright (c) 2026 dimitris-ef. PolyForm Noncommercial 1.0.0",
+    "license": "PolyForm-Noncommercial-1.0.0",
     "shortDescription": "3D model library for Unreal Engine 5",
     "resources": {
       "../../workers/unreal/*.py": "workers/unreal/",

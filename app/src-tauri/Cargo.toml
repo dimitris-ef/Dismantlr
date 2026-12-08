@@ -3,7 +3,7 @@ name = "dismantlr"
 version = "0.1.0"
 description = "3D asset library for Unreal Engine 5"
 authors = ["Dismantlr contributors"]
-license = "MIT"
+license = "PolyForm-Noncommercial-1.0.0"
 edition = "2024"
 default-run = "dismantlr"
 
