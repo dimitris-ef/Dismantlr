@@ -9,6 +9,11 @@
       "../../workers/unreal/*.py": "workers/unreal/",
       "../../workers/ue-plugin/DismantlrBridge/DismantlrBridge.uplugin": "workers/ue-plugin/DismantlrBridge/DismantlrBridge.uplugin",
       "../../workers/ue-plugin/DismantlrBridge/Content/Python/*.py": "workers/ue-plugin/DismantlrBridge/Content/Python/"
+    },
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico"
+      }
     }
   }
 }

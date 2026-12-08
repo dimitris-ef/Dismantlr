@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Dismantlr</title>
+  <rect width="1024" height="1024" rx="224" fill="#14171c"/>
+  <g stroke-width="18" stroke-linejoin="round">
+    <polygon points="512,221 728.5,346 512,471 295.5,346" fill="#6aa6ff" stroke="#6aa6ff"/>
+    <polygon points="249.5,428 466,553 466,803 249.5,678" fill="#2f6fdc" stroke="#2f6fdc"/>
+    <polygon points="558,553 774.5,428 774.5,678 558,803" fill="#1d4fa8" stroke="#1d4fa8"/>
+  </g>
+</svg>

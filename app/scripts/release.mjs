@@ -30,10 +30,10 @@ const targetDir = join(app, "src-tauri", "target", "dist");
 const env = { ...process.env, CARGO_ENCODED_RUSTFLAGS: flags, CARGO_TARGET_DIR: targetDir };
 delete env.RUSTFLAGS;
 
-execFileSync("npx", ["tauri", "build", "--config", "src-tauri/tauri.release.conf.json"], {
-  cwd: app,
-  env,
-  stdio: "inherit",
-  shell: process.platform === "win32",
-});
+const run = (cmd, args) => execFileSync(cmd, args, { cwd: app, env, stdio: "inherit", shell: process.platform === "win32" });
+
+// Tauri embeds the window icon at compile time without telling Cargo, so a changed icon would be
+// missed; recompiling just this crate (not its dependencies) keeps every release up to date.
+run("cargo", ["clean", "--release", "-p", "dismantlr", "--manifest-path", "src-tauri/Cargo.toml"]);
+run("npx", ["tauri", "build", "--config", "src-tauri/tauri.release.conf.json"]);
 console.log(`\nInstallers: ${join(targetDir, "release", "bundle")}`);

@@ -1,3 +1,5 @@
+<p align="center"><img src="app/app-icon.svg" width="128" height="128" alt="Dismantlr logo"></p>
+
 # Dismantlr
 
 A free desktop library for the 3D models in Unreal Engine 5 asset packs you own. Dismantlr takes each pack
